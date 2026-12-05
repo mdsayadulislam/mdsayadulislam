@@ -5,9 +5,8 @@
 **CSE Undergraduate | Full-Stack & Mobile App Developer | IoT & Embedded Systems**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Website-000000?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-puce-rho-41.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-sayadul-islam/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-sayadul-islam-27a128335/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mdsayadulislam)
-[![beecrowd](https://img.shields.io/badge/beecrowd-1056729-F59E0B?style=flat-square)](https://judge.beecrowd.com/en/profile/1056729)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mdsayadulislamsayad2626@gmail.com)
 
 </div>
@@ -57,8 +56,8 @@ Computer Science and Engineering undergraduate at **Bangladesh Army University o
 ### GitHub Analytics
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats-fast.vercel.app/api?username=mdsayadulislam&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mdsayadulislam&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mdsayadulislam&theme=default" alt="GitHub Stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mdsayadulislam&theme=default" alt="Top Languages" />
   <br/>
   <img height="160" src="https://streak-stats.demolab.com?user=mdsayadulislam&theme=default&hide_border=true" alt="GitHub Streak" />
 </div>
