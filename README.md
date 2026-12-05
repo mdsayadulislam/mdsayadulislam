@@ -5,8 +5,9 @@
 **CSE Undergraduate | Full-Stack & Mobile App Developer | IoT & Embedded Systems**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Website-000000?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-puce-rho-41.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-sayadul-islam-27a128335/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-sayadul-islam/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mdsayadulislam)
+[![beecrowd](https://img.shields.io/badge/beecrowd-1056729-F59E0B?style=flat-square)](https://judge.beecrowd.com/en/profile/1056729)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mdsayadulislamsayad2626@gmail.com)
 
 </div>
