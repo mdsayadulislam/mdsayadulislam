@@ -56,8 +56,8 @@ Computer Science and Engineering undergraduate at **Bangladesh Army University o
 ### GitHub Analytics
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mdsayadulislam&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdsayadulislam&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
+  <img height="160" src="https://github-readme-stats-fast.vercel.app/api?username=mdsayadulislam&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
+  <img height="160" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mdsayadulislam&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
   <br/>
   <img height="160" src="https://streak-stats.demolab.com?user=mdsayadulislam&theme=default&hide_border=true" alt="GitHub Streak" />
 </div>
